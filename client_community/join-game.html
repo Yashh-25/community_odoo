@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Join a Game - Community Hub</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="/socket.io/socket.io.js"></script>
+</head>
+<body>
+    <header><h1>Find a Game to Join</h1></header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="join-game.html">Join a Game</a>
+        <a href="tournaments.html">Tournaments</a>
+        <a href="fundraising.html">Fundraising</a>
+        <a href="blogs.html">Blogs</a>
+    </nav>
+    <main id="games-list" class="container">
+        <p>Loading available games...</p>
+    </main>
+
+    <div id="chat-modal" class="modal" style="display:none;">
+        <div class="modal-content card">
+            <span class="close-btn">&times;</span>
+            <h3>Chat</h3>
+            <div id="messages" class="messages-box"></div>
+            <form id="chat-form" style="display: flex;">
+                <input type="text" id="message-input" style="flex-grow: 1; margin-right: 10px;" placeholder="Type a message...">
+                <button type="submit" class="button">Send</button>
+            </form>
+        </div>
+    </div>
+    <footer><p>&copy; 2025 Your Community Project. All Rights Reserved.</p></footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

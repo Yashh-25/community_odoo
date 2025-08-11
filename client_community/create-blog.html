@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Create a New Blog Post</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.tiny.cloud/1/6vvfylmdkp2x7nkqi4ijrak316ed8pdk65tbdxraxzkc72hr/tinymce/7/tinymce.min.js" referrerpolicy="origin"></script>
+</head>
+<body>
+    <header><h1>Create a New Blog Post</h1></header>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="blogs.html">Blogs</a>
+    </nav>
+    
+    <main class="container">
+        <form id="create-blog-form" class="card" style="width: 80%;">
+            <div class="form-group">
+                <label for="title">Title</label>
+                <input type="text" id="title" name="title" required>
+            </div>
+            <div class="form-group">
+                <label for="author">Your Name</label>
+                <input type="text" id="author" name="author" required>
+            </div>
+            <div class="form-group">
+                <label for="sport">Sport</label>
+                <input type="text" id="sport" name="sport" required>
+            </div>
+            <div class="form-group">
+                <label for="content">Content</label>
+                <textarea id="content" name="content"></textarea>
+            </div>
+            <button type="submit" class="button">Publish Post</button>
+        </form>
+    </main>
+
+    <footer><p>&copy; 2025 Your Community Project.</p></footer>
+    
+    <script>
+      tinymce.init({
+        selector: 'textarea#content', // Targets the <textarea> with id="content"
+        plugins: 'lists link image table code help wordcount',
+        toolbar: 'undo redo | blocks | bold italic | alignleft aligncenter alignright | bullist numlist | help'
+      });
+    </script>
+    <script src="js/main.js"></script>
+</body>
+</html>
